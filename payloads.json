@@ -1,14 +1,25 @@
 [
   {
     "name": "ps5upload",
-    "filename": "ps5upload_v13.1.38.elf",
-    "url": "https://github.com/speedihb2k15/speedi.github.io/releases/download/payloads-mirror/ps5upload_v13.1.38.elf",
+    "filename": "ps5upload_v13.1.39.elf",
+    "url": "https://github.com/speedihb2k15/speedi.github.io/releases/download/payloads-mirror/ps5upload_v13.1.39.elf",
     "source": "https://github.com/phantomptr/ps5upload/releases",
-    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.38/ps5upload-13.1.38.elf",
+    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.39/ps5upload-13.1.39.elf",
     "description": "PS5 Upload is a tool designed to get your apps and homebrew onto your console without the headache of slow transfers.",
-    "last_update": "2026-12-14",
-    "version": "v13.1.38",
-    "checksum": "5db9d90a1a1e9fdcd681dc5aee755ccd72cca87ca2e36a8818b7727f078b0720"
+    "last_update": "2026-12-17",
+    "version": "v13.1.39",
+    "checksum": "6579c7f0d39c33751804cc71378ae682ab18b04349ce471f19efd8e524a17b94"
+  },
+  {
+    "name": "ftpsrv",
+    "filename": "ftpsrv_v0.23.elf",
+    "url": "https://github.com/speedihb2k15/speedi.github.io/releases/download/payloads-mirror/ftpsrv_v0.23.elf",
+    "source": "https://github.com/ps5-payload-dev/ftpsrv/releases",
+    "source_direct": "https://github.com/ps5-payload-dev/ftpsrv/releases/download/v0.23/ftpsrv-ps5.elf",
+    "description": "A simple FTP server for jailbroken PS4s and PS5s",
+    "last_update": "2026-12-16",
+    "version": "v0.23",
+    "checksum": "93a20d6279e41af4a3d7c5d19edfa7954711a30e6dee921f7a33f3e447ef2ab9"
   },
   {
     "name": "ps5-payload-manager",
@@ -20,17 +31,6 @@
     "last_update": "2026-12-05",
     "version": "v0.6.6",
     "checksum": "43817f3d8bc7ab7fde0d38b042b16bd5593999ffca00cbcceef0d9efde087e43"
-  },
-  {
-    "name": "ftpsrv",
-    "filename": "ftpsrv_v0.22.elf",
-    "url": "https://github.com/speedihb2k15/speedi.github.io/releases/download/payloads-mirror/ftpsrv_v0.22.elf",
-    "source": "https://github.com/ps5-payload-dev/ftpsrv/releases",
-    "source_direct": "https://github.com/ps5-payload-dev/ftpsrv/releases/download/v0.22/ftpsrv-ps5.elf",
-    "description": "A simple FTP server for jailbroken PS4s and PS5s",
-    "last_update": "2026-11-08",
-    "version": "v0.22",
-    "checksum": "41148c2c1cad1ea9e7cfde03e389fa918e3338e896d06167346de09adbdc8757"
   },
   {
     "name": "ShadowMountPlus",
