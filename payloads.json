@@ -1,14 +1,25 @@
 [
   {
     "name": "ps5upload",
-    "filename": "ps5upload_v13.1.57.elf",
-    "url": "https://github.com/speedihb2k15/speedi.github.io/releases/download/payloads-mirror/ps5upload_v13.1.57.elf",
+    "filename": "ps5upload_v14.0.2.elf",
+    "url": "https://github.com/speedihb2k15/speedi.github.io/releases/download/payloads-mirror/ps5upload_v14.0.2.elf",
     "source": "https://github.com/phantomptr/ps5upload/releases",
-    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.57/ps5upload-13.1.57.elf",
+    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.2/ps5upload-14.0.2.elf",
     "description": "PS5 Upload is a tool designed to get your apps and homebrew onto your console without the headache of slow transfers.",
-    "last_update": "2026-12-23",
-    "version": "v13.1.57",
-    "checksum": "3ff70cc14447542f430a250957e1c77ab31db2363c101b401a54271ad8801784"
+    "last_update": "2026-12-24",
+    "version": "v14.0.2",
+    "checksum": "4af4aea29b8d954b2c0244ba437ecb967dddf89c42184b4bae6b94ebe74a6ef2"
+  },
+  {
+    "name": "nanoDNS",
+    "filename": "nanoDNS_0.4a.elf",
+    "url": "https://github.com/speedihb2k15/speedi.github.io/releases/download/payloads-mirror/nanoDNS_0.4a.elf",
+    "source": "https://github.com/drakmor/nanoDNS/releases",
+    "source_direct": "https://github.com/drakmor/nanoDNS/releases/download/0.4a/nanodns.elf",
+    "description": "Local DNS proxy server",
+    "last_update": "2026-12-24",
+    "version": "0.4a",
+    "checksum": "9accb9763d126fd012eb75d870791d6ed104036424d63cefd7bbc37713b1f464"
   },
   {
     "name": "ShadowMountPlus",
@@ -64,17 +75,6 @@
     "last_update": "2026-09-20",
     "version": "v1.11",
     "checksum": "62d9bb6f16531e1c10fd522cb918431eaa3319dcd37405af5cc0b2240d7b2ee5"
-  },
-  {
-    "name": "nanoDNS",
-    "filename": "nanoDNS_0.4.elf",
-    "url": "https://github.com/speedihb2k15/speedi.github.io/releases/download/payloads-mirror/nanoDNS_0.4.elf",
-    "source": "https://github.com/drakmor/nanoDNS/releases",
-    "source_direct": "https://github.com/drakmor/nanoDNS/releases/download/0.4/nanodns.elf",
-    "description": "Local DNS proxy server",
-    "last_update": "2026-08-04",
-    "version": "0.4",
-    "checksum": "dcb845f3570771275b22b37534bf924a7f8ae219fb91ef00c6bccab85d1c2420"
   },
   {
     "name": "websrv",
